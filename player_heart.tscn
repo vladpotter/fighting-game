@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://damggko6jft78"]
+
+[ext_resource type="Script" uid="uid://booomti88yg65" path="res://player_heart.gd" id="1_d4hpk"]
+[ext_resource type="Texture2D" uid="uid://dsukkf42cydq3" path="res://Heart.png" id="2_jyjwd"]
+
+[node name="playerHeart" type="CharacterBody2D" unique_id=227538778]
+script = ExtResource("1_d4hpk")
+
+[node name="Heart" type="Sprite2D" parent="." unique_id=805602373]
+position = Vector2(535.75, 500.75)
+scale = Vector2(0.17031252, 0.17031252)
+texture = ExtResource("2_jyjwd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=346276585]
